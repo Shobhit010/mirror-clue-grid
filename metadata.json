@@ -1,0 +1,10 @@
+{
+  "name": "Mirror Clue Grid",
+  "description": "An exceptionally polished logic puzzle where clues are mirrored, reversed, or inverted. Interpret the distorted signs to navigate the grid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Logic Puzzle Engine",
+    "Mirrored UI Components",
+    "Progressive Difficulty Scaling"
+  ]
+}

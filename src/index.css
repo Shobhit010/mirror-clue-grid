@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-glass-bg: rgba(255, 255, 255, 0.03);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+  --color-sky-400: #38bdf8;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+}
+
+:root {
+  background-color: #020617;
+}
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    @apply text-slate-50;
+  }
+}
+
+.mesh-bg {
+  background-color: #020617;
+  background-image: 
+    radial-gradient(at 0% 0%, #1e1b4b 0, transparent 50%),
+    radial-gradient(at 100% 0%, #312e81 0, transparent 50%),
+    radial-gradient(at 100% 100%, #1e1b4b 0, transparent 50%),
+    radial-gradient(at 0% 100%, #020617 0, transparent 50%);
+}
+
+.glass-panel {
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--color-glass-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Custom reflective border animation */
+@keyframes border-glow {
+  0% { border-color: rgba(255, 255, 255, 0.05); }
+  50% { border-color: rgba(255, 255, 255, 0.2); }
+  100% { border-color: rgba(255, 255, 255, 0.05); }
+}
+
+.reflect-border {
+  animation: border-glow 4s infinite ease-in-out;
+}
